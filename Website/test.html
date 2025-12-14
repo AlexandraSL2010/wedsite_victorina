@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='tist.css') }}">
+    <title>Вопросы викторины</title>
+</head>
+<body style="background-image: url('https://avatars.mds.yandex.net/i?id=e4c8edef4a44892ed35eab8c70e6380e_l-8497242-images-thumbs&n=13'); background-size: cover;">
+    <!--<p style="background-image: url('https://avatars.mds.yandex.net/i?id=e4c8edef4a44892ed35eab8c70e6380e_l-8497242-images-thumbs&n=13');">-->
+    <h1>{{corteg}}</h1>
+    <form method="POST" action="test">
+        <input type="radio" name="name1" value="{{listic[0]}}">{{listic[0]}}
+        <input type="radio" name="name1" value="{{listic[1]}}">{{listic[1]}}
+        <input type="radio" name="name1" value="{{listic[2]}}">{{listic[2]}}
+        <input type="radio" name="name1" value="{{listic[3]}}">{{listic[3]}}
+        <input type="submit" value="Выбрать ответ">
+    </form>
+    <!--</p>-->
+    
+</body>
+</html>

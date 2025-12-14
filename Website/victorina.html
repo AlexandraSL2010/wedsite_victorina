@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+<head><link rel="stylesheet" href="{{ url_for('static', filename='victoryna.css') }}">
+    <title>Викторины Сани</title>
+</head>
+<body>
+    <h1>Викторины Сани</h1>
+    <h3><p><b>Проведение викторин (интеллектуальных игр)</b> полезно 
+    для разных участников — как для детей, так и для взрослых. 
+    Викторины — это познавательные игры, состоящие из вопросов 
+    и ответов на различные темы. Они могут проводиться в 
+    традиционной форме или онлайн, что особенно важно для людей 
+    с ограниченной мобильностью.</p></h3>
+    <img src="https://avatars.mds.yandex.net/i?id=20f110fa437322363531fc220430d3a4c0978ace-4334445-images-thumbs&n=13">
+    <form method="POST" action="/">
+        <select name="list_victorin">
+            {% for name in name1 %}
+            <option value="{{name[0]}}">{{name[1]}}</option>
+            {% endfor %}
+        </select>
+        <input type="submit" value="Выбрать викторину">
+    </form>
+    <br>
+    <form method="GET" action="/gl2">
+        <input type="submit" value="Посмотреть что можно сделать ещё">
+    </form>
+</body>
+</html>

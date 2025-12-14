@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<head>
+    <title>Созданные викторины</title>
+</head>
+<body>
+    <h1>Есть ещё и такие викторины, которые пользователями созданы :)</h1>
+    <h3>ПРВАВИМСОРАИСОРПАМПЛОАИЛОАИЛО</h3>
+    <form method="post" action="/gl2">
+        <input type="text" name="vvod">
+        <input type="submit" value="Найти">
+    </form>
+    <form method="POST" action="/gl2">
+        <select name="list_polsovatel">
+            {% for name in name1 %}
+            <option value="{{name[0]}}">{{name[1]}}</option>
+            {% endfor %}
+        </select>
+        <input type="submit" value="Выбрать викторину">
+    </form>
+    <h2>Создай свою асрпвсвмсров</h2>
+    <form method="GET" action="/get_name">
+        
+        <input type="submit" value="Создать свою викторину">
+    </form>
+</body>
+</html>

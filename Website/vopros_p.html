@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<head>
+    <title>Создание вопросов</title>
+</head>
+<body>
+    <form method="post" action="/vop_cv">
+        <h1>Создайте вопросы и добате их в викторину</h1>
+        <h2>Тект вопроса:</h2><input type="text" name="vop">
+        <h2>Тект ответа 1 (правельный):</h2><input type="text" name="true_an">
+        <h2>Тект ответа 2:</h2><input type="text" name="an2">
+        <h2>Тект ответа 3:</h2><input type="text" name="an3">
+        <h2>Тект ответа 4:</h2><input type="text" name="an4">
+        <input type="submit" value="Добавить вопрос">
+        
+    </form>
+    <form method="get" action="/"><input type="submit" value="Завершить создание викторины"></form>
+    
+</body>
+</html>
